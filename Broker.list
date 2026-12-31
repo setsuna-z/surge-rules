@@ -1,0 +1,42 @@
+# NAME: Broker
+# DESC: Custom broker services ruleset for Surge (Longbridge, Schwab, thinkorswim)
+# NOTE: Interactive Brokers (IBKR) is intentionally excluded and managed separately in Surge for mainland China direct access.
+
+# Longbridge - API endpoints and root domains
+DOMAIN-SUFFIX,lbctrl.com
+DOMAIN-SUFFIX,lbkrs.com
+DOMAIN-SUFFIX,api.lbkrs.com
+DOMAIN-SUFFIX,api-gl.lbkrs.com
+DOMAIN-SUFFIX,wbrks.com
+
+# Longbridge - official domains and app services
+DOMAIN-SUFFIX,longbridge.app
+DOMAIN-SUFFIX,longbridge.cloud
+DOMAIN-SUFFIX,longbridge.com
+DOMAIN-SUFFIX,longbridge.global
+DOMAIN-SUFFIX,longbridge.hk
+DOMAIN-SUFFIX,longbridge.sg
+DOMAIN-SUFFIX,longbridgeapp.com
+DOMAIN-SUFFIX,longbridgehk.com
+DOMAIN-SUFFIX,longportapp.cn
+DOMAIN-SUFFIX,longportapp.com
+
+# Longbridge - exact quote, trade, and OpenAPI endpoints
+DOMAIN,quote.longbridge.global
+DOMAIN,trade.longportapp.com
+DOMAIN,openapi.longbridge.com
+DOMAIN,openapi-quote.longbridge.com
+DOMAIN,openapi-trade.longbridge.com
+DOMAIN,openapi.longbridge.cn
+DOMAIN,openapi-quote.longbridge.cn
+DOMAIN,openapi-trade.longbridge.cn
+
+# US brokers - Schwab
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.com.cn
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.co.uk
+
+# US brokers - thinkorswim
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tdameritrade.com
